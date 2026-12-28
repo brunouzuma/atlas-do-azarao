@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas do Azarão · Cinco duelos reais em que o pequeno dá o troco</title>
+<meta name="claude:search" content="Página de vendas do e-book ilustrado Atlas do Azarão, com cinco duelos reais entre bichos pequenos e predadores. Mostra a capa, os cinco duelos com ilustrações, páginas de amostra, a oferta, a garantia e perguntas frequentes. Visual escuro de documentário de natureza, com detalhes dourados. Landing page de infoproduto.">
+
+<meta name="description" content="Cinco histórias ilustradas de bichos pequenos contra predadores, com a ciência que viu aquilo acontecer de verdade. E-book em PDF, 83 páginas, R$ 19,90.">
+<meta property="og:title" content="Atlas do Azarão">
+<meta property="og:description" content="Na natureza, quem ganha nem sempre é o maior. Cinco duelos reais, ilustrados, com fontes.">
+<meta property="og:image" content="img/pag01.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#10151b;--noite2:#181f27;--ouro:#d9a441;--papel:#f3ece0;--tinta:#1d2229;--cinza:#9aa3ad}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noite);color:#e9e4da;font:400 18px/1.6 "Source Serif 4",Georgia,serif}
+img{max-width:100%;height:auto;display:block}
+.w{max-width:720px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.btn,.rot{font-family:Oswald,"Arial Narrow",Arial,sans-serif;letter-spacing:.01em}
+h1{font-size:clamp(34px,7vw,52px);line-height:1.08;margin:0 0 16px;font-weight:600;text-transform:uppercase}
+h2{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:0 0 18px;font-weight:600;text-transform:uppercase}
+h3{font-size:22px;margin:0 0 6px;font-weight:500}
+.rot{color:var(--ouro);font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 10px}
+section{padding:64px 0}
+.papel{background:var(--papel);color:var(--tinta)}
+.papel .rot{color:#a8741c}
+/* abertura */
+.hero{padding:36px 0 56px;background:radial-gradient(ellipse at 50% 0%,#24303b 0%,var(--noite) 70%)}
+.hero .w{display:grid;gap:28px;align-items:center}
+.hero .sub{font-size:19px;color:#d6d0c4;margin:0 0 22px}
+.capa{width:min(52%,330px);margin:0 auto;border-radius:6px;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.06);transform:rotate(-1.5deg)}
+.preco{font-family:Oswald,sans-serif;font-size:15px;color:var(--cinza);letter-spacing:.04em;margin:0 0 16px}
+.preco b{font-size:34px;color:#fff;font-weight:600;margin-right:8px;vertical-align:-4px}
+.btn{display:block;text-align:center;background:var(--ouro);color:#17120a;text-decoration:none;font-size:21px;font-weight:600;text-transform:uppercase;padding:18px 22px;border-radius:8px;box-shadow:0 8px 24px rgba(217,164,65,.25);transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.miudo{font-size:14px;color:var(--cinza);text-align:center;margin:10px 0 0}
+@media(min-width:860px){.capa{width:min(88%,360px)}.hero .w{max-width:1040px;grid-template-columns:1.1fr .9fr}.hero .txt{order:1}.hero .cap{order:2}}
+/* ponte */
+.ponte p{font-size:21px;margin:0 0 4px}
+.ponte .gap{height:18px}
+.ponte .fim{font-size:24px;color:var(--ouro);font-weight:600;margin-top:22px}
+/* duelos */
+.duelos{display:grid;gap:22px}
+.duelo{background:var(--noite2);border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.06)}
+.duelo img{aspect-ratio:4/3;object-fit:cover;object-position:50% 68%;width:100%}
+.duelo div{padding:16px 18px 18px}
+.duelo h3{color:#fff}
+.duelo p{margin:0;color:#cfc9bd}
+.num{color:var(--ouro);font-family:Oswald,sans-serif;font-size:14px;letter-spacing:.14em}
+@media(min-width:860px){.duelos{grid-template-columns:1fr 1fr}.duelo:last-child{grid-column:1/-1}}
+/* capítulo */
+ol.passos{padding:0;margin:0 0 30px;list-style:none;counter-reset:p}
+ol.passos li{counter-increment:p;position:relative;padding:0 0 14px 48px}
+ol.passos li:before{content:counter(p);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--tinta);color:var(--ouro);font:600 16px/32px Oswald,sans-serif;text-align:center}
+.amostras{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 22px 18px;margin:0 -22px}
+.amostras img{flex:0 0 62%;max-width:300px;scroll-snap-align:center;border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.dica{font-size:14px;color:#6b6257;text-align:center;margin:6px 0 0}
+@media(min-width:860px){.amostras{overflow:visible;margin:0;padding:4px 0 0;justify-content:center}.amostras img{flex:1 1 0}.dica{display:none}}
+/* para quem */
+.quem{display:grid;gap:16px}
+.quem div{background:var(--noite2);border-left:3px solid var(--ouro);padding:18px 20px;border-radius:0 8px 8px 0}
+.quem p{margin:0}
+/* confiar */
+.confiar p{margin:0 0 14px}
+.selo{display:inline-block;border:1px solid #c9b89a;color:#7a6a50;font:500 13px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:4px}
+/* oferta */
+.oferta{background:linear-gradient(180deg,var(--noite) 0%,#1a222b 100%)}
+.caixa{background:var(--noite2);border:1px solid rgba(217,164,65,.4);border-radius:14px;padding:28px 22px}
+.caixa ul{list-style:none;padding:0;margin:0 0 24px}
+.caixa li{padding:9px 0 9px 32px;position:relative;border-bottom:1px solid rgba(255,255,255,.06)}
+.caixa li:before{content:"✓";position:absolute;left:4px;color:var(--ouro);font-weight:700}
+.caixa .valor{text-align:center;margin:0 0 18px}
+.caixa .valor b{display:block;font:600 52px/1 Oswald,sans-serif;color:#fff}
+.caixa .valor span{color:var(--cinza);font-size:15px}
+/* garantia */
+.garantia{display:flex;gap:20px;align-items:center}
+.garantia .g{flex:0 0 92px;height:92px;border-radius:50%;border:3px solid var(--ouro);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Oswald,sans-serif;color:var(--ouro);line-height:1}
+.garantia .g b{font-size:36px}
+.garantia .g span{font-size:12px;letter-spacing:.12em}
+.garantia p{margin:0}
+/* faq */
+details{border-bottom:1px solid #d9cfbd;padding:16px 0}
+summary{cursor:pointer;font-weight:600;list-style:none;position:relative;padding-right:28px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;top:-2px;color:#a8741c;font:600 22px Oswald,sans-serif}
+details[open] summary:after{content:"−"}
+details p{margin:10px 0 0}
+/* fim */
+.fim{text-align:center;padding:72px 0 40px}
+.fim p{font-size:22px;margin:0 0 4px}
+.fim .btn{margin-top:28px}
+footer{padding:28px 0 90px;text-align:center;font-size:13px;color:#6f7882}
+footer p{margin:4px 0}
+/* barra fixa no celular */
+.barra{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(16,21,27,.94);backdrop-filter:blur(6px);border-top:1px solid rgba(255,255,255,.08);display:flex;gap:12px;align-items:center;transform:translateY(110%);transition:transform .25s}
+.barra.on{transform:none}
+.barra .p{font:600 20px Oswald,sans-serif;color:#fff;white-space:nowrap}
+.barra .btn{flex:1;font-size:17px;padding:13px 12px}
+@media(min-width:860px){.barra{display:none}}
+</style>
+</head>
+<body>
+
+<!-- 1 · Abertura -->
+<header class="hero">
+  <div class="w">
+    <div class="cap"><img class="capa" src="img/pag01.jpg" alt="Capa do e-book Atlas do Azarão" width="800" height="1134"></div>
+    <div class="txt">
+      <p class="rot">Das histórias do canal O Troco da Natureza</p>
+      <h1>Na natureza, quem ganha nem sempre é o maior.</h1>
+      <p class="sub">Atlas do Azarão: cinco histórias ilustradas de bichos pequenos contra predadores. Cada uma com a ciência que viu aquilo acontecer de verdade. Para ler sozinho ou com os filhos.</p>
+      <p class="preco"><b>R$ 19,90</b> e-book em PDF · 83 páginas · entrega na hora</p>
+      <a class="btn comprar" href="#oferta">Quero o Atlas</a>
+      <p class="miudo">Pagamento seguro pela Hotmart · 7 dias de garantia</p>
+    </div>
+  </div>
+</header>
+
+<!-- 2 · Ponte com o vídeo -->
+<section class="ponte">
+  <div class="w">
+    <p>Você viu o vídeo.</p>
+    <p>Viu o pequeno encurralado.</p>
+    <p>E viu quando ele virou o jogo.</p>
+    <div class="gap"></div>
+    <p>Mas o vídeo tem 10 minutos. Não dá tempo de contar tudo.</p>
+    <p>Por que os lobos desistiram?</p>
+    <p>Como um rato escapa de uma cascavel?</p>
+    <p>Isso existe mesmo?</p>
+    <p class="fim">O Atlas do Azarão conta o resto.</p>
+  </div>
+</section>
+
+<!-- 3 · Os 5 duelos -->
+<section style="padding-top:20px">
+  <div class="w">
+    <p class="rot">Dentro do livro</p>
+    <h2>Os 5 duelos</h2>
+    <div class="duelos">
+      <article class="duelo"><img src="img/duelo1.jpg" alt="Bois-almiscarados em círculo na neve" loading="lazy"><div><span class="num">DUELO 1</span><h3>Boi-almiscarado × lobos</h3><p>A manada fecha um círculo, com os filhotes no meio.</p></div></article>
+      <article class="duelo"><img src="img/duelo2.jpg" alt="Rato-canguru no deserto à noite" loading="lazy"><div><span class="num">DUELO 2</span><h3>Rato-canguru × cascavel-chifruda</h3><p>O bote vem. O rato já está no ar.</p></div></article>
+      <article class="duelo"><img src="img/duelo3.jpg" alt="Bando de suricatas diante de uma naja" loading="lazy"><div><span class="num">DUELO 3</span><h3>Suricatas × naja-do-cabo</h3><p>Um contra a cobra não dá. Mas eles nunca vêm sozinhos.</p></div></article>
+      <article class="duelo"><img src="img/duelo4.jpg" alt="Matriarca elefante protegendo o filhote" loading="lazy"><div><span class="num">DUELO 4</span><h3>Filhote de elefante × leoas</h3><p>O grito do filhote. E a resposta da matriarca.</p></div></article>
+      <article class="duelo"><img src="img/duelo5.jpg" alt="Manada de búfalos na savana" loading="lazy"><div><span class="num">DUELO 5</span><h3>Filhote de búfalo × leoas</h3><p>O filhote parecia perdido. Até a manada voltar.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · Como é cada capítulo -->
+<section class="papel">
+  <div class="w">
+    <p class="rot">Por dentro</p>
+    <h2>Como é cada capítulo</h2>
+    <p>Todo capítulo segue o mesmo caminho:</p>
+    <ol class="passos">
+      <li><b>A história</b>, ilustrada página a página, como no canal.</li>
+      <li><b>A ficha do duelo</b>: quem é quem, peso, arma e ponto fraco.</li>
+      <li><b>O infográfico</b>: como o truque do pequeno funciona.</li>
+      <li><b>O duelo em 5 momentos</b>: a virada, passo a passo.</li>
+      <li><b>O que é real</b>: o que os pesquisadores registraram, com as fontes.</li>
+    </ol>
+    <div class="amostras">
+      <img src="img/pag38.jpg" alt="Página de história do capítulo das suricatas" loading="lazy">
+      <img src="img/pag36.jpg" alt="Ficha do duelo suricata contra naja-do-cabo" loading="lazy">
+      <img src="img/pag37.jpg" alt="Infográfico: um grito para cada perigo" loading="lazy">
+      <img src="img/pag48.jpg" alt="Página O que é real, com as fontes" loading="lazy">
+    </div>
+    <p class="dica">Arraste para o lado para ver mais páginas ›</p>
+  </div>
+</section>
+
+<!-- 5 · Para quem é -->
+<section>
+  <div class="w">
+    <p class="rot">Para quem é</p>
+    <h2>Um livro, dois jeitos de ler</h2>
+    <div class="quem">
+      <div><p><b>Para você que gosta de bicho:</b> quer ir além do vídeo e entender o porquê.</p></div>
+      <div><p><b>Para pais e filhos:</b> histórias curtas e ilustradas, boas de ler juntos antes de dormir. Não tem sangue nem morte em cena. O predador sai humilhado, não ferido.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Por que confiar -->
+<section class="papel confiar">
+  <div class="w">
+    <p class="rot">Por que confiar</p>
+    <h2>Os personagens são inventados. O comportamento não é.</h2>
+    <p>Cada fato do livro tem a fonte no fim do capítulo: estudos e instituições que observaram esses bichos.</p>
+    <p>As ilustrações são uma reconstrução feita com IA de um comportamento real e documentado. A gente avisa porque não esconde nada de você.</p>
+    <span class="selo">Fatos com fonte · IA declarada</span>
+  </div>
+</section>
+
+<!-- 7 · A oferta -->
+<section class="oferta" id="oferta">
+  <div class="w">
+    <p class="rot">A oferta</p>
+    <h2>O que você recebe</h2>
+    <div class="caixa">
+      <ul>
+        <li>O <b>Atlas do Azarão</b> completo: 5 duelos e 83 páginas ilustradas, em PDF</li>
+        <li>Leitura no celular, no tablet ou no computador</li>
+        <li>Entrega imediata pela Hotmart, no seu e-mail</li>
+        <li><b>Capítulos novos sem custo:</b> a cada vídeo novo do canal entra um capítulo novo, e você recebe a atualização</li>
+      </ul>
+      <p class="valor"><b>R$ 19,90</b><span>pagamento único</span></p>
+      <a class="btn comprar" href="#oferta">Quero o Atlas</a>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · Garantia -->
+<section style="padding-top:20px">
+  <div class="w garantia">
+    <div class="g"><b>7</b><span>DIAS</span></div>
+    <p><b>7 dias de garantia.</b> Leia o livro. Se não gostar, peça o reembolso pela Hotmart dentro de 7 dias e receba 100% de volta, sem precisar explicar.</p>
+  </div>
+</section>
+
+<!-- 9 · Perguntas frequentes -->
+<section class="papel">
+  <div class="w">
+    <p class="rot">Dúvidas</p>
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Dá para ler no celular?</summary><p>Sim. O livro tem formato A5 em pé, pensado para a tela.</p></details>
+    <details><summary>As histórias são reais?</summary><p>O comportamento é real e tem fonte. As cenas e os personagens são dramatizados, como no canal.</p></details>
+    <details><summary>Para que idade é?</summary><p>Uma criança pequena pode ouvir os pais lendo. A partir de uns 8 anos, já dá para ler sozinha.</p></details>
+    <details><summary>Por que IA?</summary><p>Ninguém filmou esses duelos desse jeito. A IA reconstrói a cena, e a ciência garante o fato.</p></details>
+    <details><summary>Como recebo os capítulos novos?</summary><p>Pela própria Hotmart, na área de quem comprou, sem pagar nada a mais.</p></details>
+  </div>
+</section>
+
+<!-- 10 · Fechamento -->
+<section class="fim">
+  <div class="w">
+    <p>O azarão sempre tem a vez dele.</p>
+    <p>Agora você tem o livro inteiro.</p>
+    <a class="btn comprar" href="#oferta">Quero o Atlas por R$ 19,90</a>
+    <p class="miudo">Pagamento seguro pela Hotmart · 7 dias de garantia</p>
+  </div>
+</section>
+
+<footer>
+  <div class="w">
+    <p>O Troco da Natureza · o azarão sempre tem a vez dele.</p>
+    <p>Ilustrações: reconstrução visual com IA de comportamento real documentado.</p>
+  </div>
+</footer>
+
+<div class="barra" id="barra"><span class="p">R$ 19,90</span><a class="btn comprar" href="#oferta">Quero o Atlas</a></div>
+
+<script>
+// Cole aqui o link de compra da Hotmart quando o produto for cadastrado.
+// Enquanto estiver vazio, os botões levam para a seção da oferta.
+var HOTMART_URL = "";
+if (HOTMART_URL) document.querySelectorAll('a.comprar').forEach(function(a){ a.href = HOTMART_URL; });
+var barra = document.getElementById('barra'), hero = document.querySelector('.hero');
+new IntersectionObserver(function(e){ barra.classList.toggle('on', !e[0].isIntersecting); }).observe(hero);
+</script>
+</body>
+</html>
