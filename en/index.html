@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Underdog Atlas · Five real duels where the little one fights back</title>
+<meta name="claude:search" content="Sales page for The Underdog Atlas, an illustrated e-book with five real duels between small animals and predators. It shows the cover, the five duels with illustrations, sample pages, the offer, the guarantee and FAQs. Dark nature-documentary look with gold accents. Digital product landing page.">
+<meta name="description" content="Five illustrated stories of small animals against predators, with the science that saw it happen. PDF e-book, 83 pages, $7.">
+<meta property="og:title" content="The Underdog Atlas">
+<meta property="og:description" content="In nature, the winner isn't always the biggest. Five real duels, illustrated, with sources.">
+<meta property="og:image" content="img/pag01.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#10151b;--noite2:#181f27;--ouro:#d9a441;--papel:#f3ece0;--tinta:#1d2229;--cinza:#9aa3ad}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noite);color:#e9e4da;font:400 18px/1.6 "Source Serif 4",Georgia,serif}
+img{max-width:100%;height:auto;display:block}
+.w{max-width:720px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.btn,.rot{font-family:Oswald,"Arial Narrow",Arial,sans-serif;letter-spacing:.01em}
+h1{font-size:clamp(34px,7vw,52px);line-height:1.08;margin:0 0 16px;font-weight:600;text-transform:uppercase}
+h2{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:0 0 18px;font-weight:600;text-transform:uppercase}
+h3{font-size:22px;margin:0 0 6px;font-weight:500}
+.rot{color:var(--ouro);font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 10px}
+section{padding:64px 0}
+.papel{background:var(--papel);color:var(--tinta)}
+.papel .rot{color:#a8741c}
+/* abertura */
+.hero{padding:36px 0 56px;background:radial-gradient(ellipse at 50% 0%,#24303b 0%,var(--noite) 70%)}
+.hero .w{display:grid;gap:28px;align-items:center}
+.hero .sub{font-size:19px;color:#d6d0c4;margin:0 0 22px}
+.capa{width:min(52%,330px);margin:0 auto;border-radius:6px;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.06);transform:rotate(-1.5deg)}
+.preco{font-family:Oswald,sans-serif;font-size:15px;color:var(--cinza);letter-spacing:.04em;margin:0 0 16px}
+.preco b{font-size:34px;color:#fff;font-weight:600;margin-right:8px;vertical-align:-4px}
+.btn{display:block;text-align:center;background:var(--ouro);color:#17120a;text-decoration:none;font-size:21px;font-weight:600;text-transform:uppercase;padding:18px 22px;border-radius:8px;box-shadow:0 8px 24px rgba(217,164,65,.25);transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.miudo{font-size:14px;color:var(--cinza);text-align:center;margin:10px 0 0}
+@media(min-width:860px){.capa{width:min(88%,360px)}.hero .w{max-width:1040px;grid-template-columns:1.1fr .9fr}.hero .txt{order:1}.hero .cap{order:2}}
+/* ponte */
+.ponte p{font-size:21px;margin:0 0 4px}
+.ponte .gap{height:18px}
+.ponte .fim{font-size:24px;color:var(--ouro);font-weight:600;margin-top:22px}
+/* duelos */
+.duelos{display:grid;gap:22px}
+.duelo{background:var(--noite2);border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.06)}
+.duelo img{aspect-ratio:4/3;object-fit:cover;object-position:50% 68%;width:100%}
+.duelo div{padding:16px 18px 18px}
+.duelo h3{color:#fff}
+.duelo p{margin:0;color:#cfc9bd}
+.num{color:var(--ouro);font-family:Oswald,sans-serif;font-size:14px;letter-spacing:.14em}
+@media(min-width:860px){.duelos{grid-template-columns:1fr 1fr}.duelo:last-child{grid-column:1/-1}}
+/* capítulo */
+ol.passos{padding:0;margin:0 0 30px;list-style:none;counter-reset:p}
+ol.passos li{counter-increment:p;position:relative;padding:0 0 14px 48px}
+ol.passos li:before{content:counter(p);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--tinta);color:var(--ouro);font:600 16px/32px Oswald,sans-serif;text-align:center}
+.amostras{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 22px 18px;margin:0 -22px}
+.amostras img{flex:0 0 62%;max-width:300px;scroll-snap-align:center;border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.dica{font-size:14px;color:#6b6257;text-align:center;margin:6px 0 0}
+@media(min-width:860px){.amostras{overflow:visible;margin:0;padding:4px 0 0;justify-content:center}.amostras img{flex:1 1 0}.dica{display:none}}
+/* para quem */
+.quem{display:grid;gap:16px}
+.quem div{background:var(--noite2);border-left:3px solid var(--ouro);padding:18px 20px;border-radius:0 8px 8px 0}
+.quem p{margin:0}
+/* confiar */
+.confiar p{margin:0 0 14px}
+.selo{display:inline-block;border:1px solid #c9b89a;color:#7a6a50;font:500 13px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:4px}
+/* oferta */
+.oferta{background:linear-gradient(180deg,var(--noite) 0%,#1a222b 100%)}
+.caixa{background:var(--noite2);border:1px solid rgba(217,164,65,.4);border-radius:14px;padding:28px 22px}
+.caixa ul{list-style:none;padding:0;margin:0 0 24px}
+.caixa li{padding:9px 0 9px 32px;position:relative;border-bottom:1px solid rgba(255,255,255,.06)}
+.caixa li:before{content:"✓";position:absolute;left:4px;color:var(--ouro);font-weight:700}
+.caixa .valor{text-align:center;margin:0 0 18px}
+.caixa .valor b{display:block;font:600 52px/1 Oswald,sans-serif;color:#fff}
+.caixa .valor span{color:var(--cinza);font-size:15px}
+/* garantia */
+.garantia{display:flex;gap:20px;align-items:center}
+.garantia .g{flex:0 0 92px;height:92px;border-radius:50%;border:3px solid var(--ouro);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Oswald,sans-serif;color:var(--ouro);line-height:1}
+.garantia .g b{font-size:36px}
+.garantia .g span{font-size:12px;letter-spacing:.12em}
+.garantia p{margin:0}
+/* faq */
+details{border-bottom:1px solid #d9cfbd;padding:16px 0}
+summary{cursor:pointer;font-weight:600;list-style:none;position:relative;padding-right:28px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;top:-2px;color:#a8741c;font:600 22px Oswald,sans-serif}
+details[open] summary:after{content:"−"}
+details p{margin:10px 0 0}
+/* fim */
+.fim{text-align:center;padding:72px 0 40px}
+.fim p{font-size:22px;margin:0 0 4px}
+.fim .btn{margin-top:28px}
+footer{padding:28px 0 90px;text-align:center;font-size:13px;color:#6f7882}
+footer p{margin:4px 0}
+/* barra fixa no celular */
+.barra{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(16,21,27,.94);backdrop-filter:blur(6px);border-top:1px solid rgba(255,255,255,.08);display:flex;gap:12px;align-items:center;transform:translateY(110%);transition:transform .25s}
+.barra.on{transform:none}
+.barra .p{font:600 20px Oswald,sans-serif;color:#fff;white-space:nowrap}
+.barra .btn{flex:1;font-size:17px;padding:13px 12px}
+@media(min-width:860px){.barra{display:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="w">
+    <div class="cap"><img class="capa" src="img/pag01.jpg" alt="The Underdog Atlas" width="800" height="1134"></div>
+    <div class="txt">
+      <p class="rot">From the stories of the Nature's Payback channel</p>
+      <h1>In nature, the winner isn't always the biggest.</h1>
+      <p class="sub">The Underdog Atlas: five illustrated stories of small animals up against predators. Each one comes with the science that saw it really happen. Read it on your own or with your kids.</p>
+      <p class="preco"><b>$7</b> PDF e-book · 83 pages · instant delivery</p>
+      <a class="btn comprar" href="https://pay.hotmart.com/Y109254834B?off=qkxlft05">Get the Atlas</a>
+      <p class="miudo">Secure checkout by Hotmart · 7-day guarantee</p>
+    </div>
+  </div>
+</header>
+
+<section class="ponte">
+  <div class="w">
+    <p>You watched the video.</p>
+    <p>You saw the little one cornered.</p>
+    <p>And you saw the moment it turned the tables.</p>
+    <div class="gap"></div>
+    <p>But the video is 10 minutes long. There's no time to tell it all.</p>
+    <p>Why did the wolves give up?</p>
+    <p>How does a rat escape a rattlesnake?</p>
+    <p>Is this even real?</p>
+    <p class="fim">The Underdog Atlas tells you the rest.</p>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="w">
+    <p class="rot">Inside the book</p>
+    <h2>The 5 duels</h2>
+    <div class="duelos">
+      <article class="duelo"><img src="img/duelo1.jpg" alt="Musk oxen in a circle on the snow" loading="lazy"><div><span class="num">DUEL 1</span><h3>Musk ox vs. wolves</h3><p>The herd forms a circle, with the calves in the middle.</p></div></article>
+      <article class="duelo"><img src="img/duelo2.jpg" alt="Kangaroo rat in the desert at night" loading="lazy"><div><span class="num">DUEL 2</span><h3>Kangaroo rat vs. sidewinder</h3><p>The strike comes. The rat is already in the air.</p></div></article>
+      <article class="duelo"><img src="img/duelo3.jpg" alt="A mob of meerkats facing a cobra" loading="lazy"><div><span class="num">DUEL 3</span><h3>Meerkats vs. Cape cobra</h3><p>One against the snake doesn't stand a chance. But they never come alone.</p></div></article>
+      <article class="duelo"><img src="img/duelo4.jpg" alt="Matriarch elephant guarding her calf" loading="lazy"><div><span class="num">DUEL 4</span><h3>Baby elephant vs. lionesses</h3><p>The calf's cry. And the matriarch's answer.</p></div></article>
+      <article class="duelo"><img src="img/duelo5.jpg" alt="Buffalo herd on the savanna" loading="lazy"><div><span class="num">DUEL 5</span><h3>Buffalo calf vs. lionesses</h3><p>The calf looked lost. Until the herd came back.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="papel">
+  <div class="w">
+    <p class="rot">A look inside</p>
+    <h2>What each chapter looks like</h2>
+    <p>Every chapter follows the same path:</p>
+    <ol class="passos">
+      <li><b>The story</b>, illustrated page by page, just like on the channel.</li>
+      <li><b>The duel card</b>: who's who, weight, weapon and weak spot.</li>
+      <li><b>The infographic</b>: how the little one's trick works.</li>
+      <li><b>The duel in 5 moments</b>: the turnaround, step by step.</li>
+      <li><b>What's real</b>: what researchers have recorded, with sources.</li>
+    </ol>
+    <div class="amostras">
+      <img src="img/pag38.jpg" alt="Story page from the meerkat chapter" loading="lazy">
+      <img src="img/pag36.jpg" alt="Duel card: meerkat vs. Cape cobra" loading="lazy">
+      <img src="img/pag37.jpg" alt="Infographic: one call for each danger" loading="lazy">
+      <img src="img/pag48.jpg" alt="What's real page, with sources" loading="lazy">
+    </div>
+    <p class="dica">Swipe to see more pages ›</p>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <p class="rot">Who it's for</p>
+    <h2>One book, two ways to read it</h2>
+    <div class="quem">
+      <div><p><b>For animal lovers:</b> you want to go beyond the video and understand the why.</p></div>
+      <div><p><b>For parents and kids:</b> short, illustrated stories, great to read together at bedtime. No blood and no deaths on the page. The predator walks away humiliated, not hurt.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="papel confiar">
+  <div class="w">
+    <p class="rot">Why trust it</p>
+    <h2>The characters are made up. The behavior isn't.</h2>
+    <p>Every fact in the book has its source at the end of the chapter: studies and institutions that observed these animals.</p>
+    <p>The illustrations are an AI reconstruction of real, documented behavior. We tell you because we have nothing to hide.</p>
+    <span class="selo">Sourced facts · AI disclosed</span>
+  </div>
+</section>
+
+<section class="oferta" id="oferta">
+  <div class="w">
+    <p class="rot">The offer</p>
+    <h2>What you get</h2>
+    <div class="caixa">
+      <ul>
+        <li>The complete <b>Underdog Atlas</b>: 5 duels and 83 illustrated pages, as a PDF</li>
+        <li>Read it on your phone, tablet or computer</li>
+        <li>Instant delivery by Hotmart, straight to your email</li>
+        <li><b>New chapters at no extra cost:</b> every new video on the channel adds a new chapter, and you get the update</li>
+      </ul>
+      <p class="valor"><b>$7</b><span>one-time payment</span></p>
+      <a class="btn comprar" href="https://pay.hotmart.com/Y109254834B?off=qkxlft05">Get the Atlas</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="w garantia">
+    <div class="g"><b>7</b><span>DAYS</span></div>
+    <p><b>7-day guarantee.</b> Read the book. If you don't like it, ask Hotmart for a refund within 7 days and get 100% back, no questions asked.</p>
+  </div>
+</section>
+
+<section class="papel">
+  <div class="w">
+    <p class="rot">Questions</p>
+    <h2>FAQ</h2>
+    <details><summary>Can I read it on my phone?</summary><p>Yes. The book is a portrait A5 format, made for screens.</p></details>
+    <details><summary>Are the stories real?</summary><p>The behavior is real and sourced. The scenes and characters are dramatized, just like on the channel.</p></details>
+    <details><summary>What age is it for?</summary><p>Little kids can listen while a parent reads. From about age 8, they can read it on their own.</p></details>
+    <details><summary>Why AI?</summary><p>Nobody filmed these duels like this. AI rebuilds the scene, and science backs the facts.</p></details>
+    <details><summary>How do I get new chapters?</summary><p>Through Hotmart, in your buyer area, at no extra cost.</p></details>
+  </div>
+</section>
+
+<section class="fim">
+  <div class="w">
+    <p>The underdog always gets its turn.</p>
+    <p>Now you get the whole book.</p>
+    <a class="btn comprar" href="https://pay.hotmart.com/Y109254834B?off=qkxlft05">Get the Atlas for $7</a>
+    <p class="miudo">Secure checkout by Hotmart · 7-day guarantee</p>
+  </div>
+</section>
+
+<footer>
+  <div class="w">
+    <p>Nature's Payback · the underdog always gets its turn.</p>
+    <p>Illustrations: visual reconstruction made with AI of real, documented animal behavior.</p>
+  </div>
+</footer>
+
+<div class="barra" id="barra"><span class="p">$7</span><a class="btn comprar" href="https://pay.hotmart.com/Y109254834B?off=qkxlft05">Get the Atlas</a></div>
+
+<script>
+var HOTMART_URL = "https://pay.hotmart.com/Y109254834B?off=qkxlft05";
+if (HOTMART_URL) document.querySelectorAll('a.comprar').forEach(function(a){ a.href = HOTMART_URL; });
+var barra = document.getElementById('barra'), hero = document.querySelector('.hero');
+new IntersectionObserver(function(e){ barra.classList.toggle('on', !e[0].isIntersecting); }).observe(hero);
+</script>
+</body>
+</html>
